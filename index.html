@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>유모차 예배 안내</title>
+<meta name="description" content="2027년 1월 9일(토) 오후 4시 · 1층 조이카페 · 영유아 가정 부모님들을 위한 유모차 예배 안내 및 Q&amp;A">
+<meta property="og:title" content="유모차 예배 안내">
+<meta property="og:description" content="2027년 1월 9일(토) 오후 4시 · 1층 조이카페">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  /*
+    Concept options (off the phone):
+    1. A sunlit church lobby corkboard pinned with warm kraft sheets and sage felt tags
+    2. A cozy wooden-floor welcome booklet in 조이카페 with soft daylight coming through the window
+    3. A folded linen baby blanket with an embroidered olive-and-apricot invitation card
+
+    Chosen: #2 — A warm, sunlit wooden-floor welcome poster for 조이카페.
+    Ground: warm oat-butter (#F7F3EA) with crisp cream sheet (#FFFDF8), deep warm espresso ink (#2E2924),
+    sage eucalyptus primary accent (#456B57), gentle apricot secondary accent (#C47A4C).
+    Dark mode: evening café lighting (#1D1A16 ground, #26221C sheet, #F1EBE0 ink, #8AB59D sage, #E09A6D apricot).
+    Everything sits calmly on generous spacing with fine hairline dividers, gentle rounds,
+    Hahmlet for warm bookish display typography, and Pretendard for clear everyday reading.
+  */
+
+  :root {
+    --bg: #F7F3EA;
+    --surface: #FFFDF8;
+    --surface-soft: #F0EAE0;
+    --ink: #2E2924;
+    --ink-muted: #5F584F;
+    --ink-subtle: #787066;
+    --line: rgba(46, 41, 36, 0.12);
+    --sage: #3F634F;
+    --sage-soft: rgba(63, 99, 79, 0.10);
+    --apricot: #B86E3E;
+    --apricot-soft: rgba(184, 110, 62, 0.12);
+    --on-accent: #FFFDF8;
+    --radius-lg: 22px;
+    --radius-md: 14px;
+    --shadow-soft: 0 10px 30px rgba(46, 41, 36, 0.06);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1D1A16;
+      --surface: #26221D;
+      --surface-soft: #302B24;
+      --ink: #F2ECE1;
+      --ink-muted: #CFC6B8;
+      --ink-subtle: #ABA193;
+      --line: rgba(242, 236, 225, 0.14);
+      --sage: #8AB59D;
+      --sage-soft: rgba(138, 181, 157, 0.14);
+      --apricot: #E2A073;
+      --apricot-soft: rgba(226, 160, 115, 0.15);
+      --on-accent: #1D1A16;
+      --shadow-soft: 0 12px 32px rgba(0, 0, 0, 0.28);
+    }
+  }
+
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    font-size: 16px;
+    line-height: 1.68;
+    overflow-x: hidden;
+  }
+
+  body {
+    padding: 0 0 calc(48px + env(safe-area-inset-bottom));
+  }
+
+  .wrap {
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px 18px 0;
+  }
+
+  /* Hero */
+  .hero {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    padding: 28px 22px 26px;
+    box-shadow: var(--shadow-soft);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-art {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+  }
+
+  .hero-date-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: Hahmlet, Pretendard, serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--sage);
+    background: var(--sage-soft);
+    padding: 6px 14px;
+    border-radius: 999px;
+  }
+
+  .hero-motif {
+    color: var(--apricot);
+    opacity: 0.9;
+    flex-shrink: 0;
+  }
+
+  .hero h1 {
+    font-family: Hahmlet, Pretendard, serif;
+    font-size: clamp(30px, 6vw, 42px);
+    font-weight: 700;
+    line-height: 1.24;
+    letter-spacing: -0.02em;
+    margin: 0 0 14px;
+    color: var(--ink);
+  }
+
+  .hero-lead {
+    margin: 0 0 18px;
+    font-size: 16px;
+    line-height: 1.72;
+    color: var(--ink-muted);
+    word-break: keep-all;
+  }
+
+  .verse-strip {
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px dashed var(--line);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 6px 12px;
+  }
+
+  .verse-ref {
+    font-family: Hahmlet, Pretendard, serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--sage);
+  }
+
+  .verse-title {
+    font-family: Hahmlet, Pretendard, serif;
+    font-size: 16px;
+    color: var(--ink);
+  }
+
+  .verse-preacher {
+    font-size: 14px;
+    color: var(--ink-subtle);
+  }
+
+  /* Grid layout on wide screens */
+  .main-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-top: 18px;
+  }
+
+  .section-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    padding: 24px 20px;
+    box-shadow: var(--shadow-soft);
+    min-width: 0;
+  }
+
+  .section-title {
+    font-family: Hahmlet, Pretendard, serif;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0 0 16px;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .section-title svg {
+    color: var(--sage);
+    flex-shrink: 0;
+  }
+
+  /* Info list */
+  .info-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .info-row {
+    display: grid;
+    grid-template-columns: 76px 1fr;
+    gap: 12px;
+    padding: 13px 0;
+    border-bottom: 1px solid var(--line);
+    align-items: start;
+  }
+
+  .info-row:first-child {
+    padding-top: 2px;
+  }
+
+  .info-row:last-child {
+    border-bottom: none;
+    padding-bottom: 2px;
+  }
+
+  .info-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--sage);
+    padding-top: 1px;
+  }
+
+  .info-value {
+    font-size: 15.5px;
+    color: var(--ink);
+    line-height: 1.55;
+    word-break: keep-all;
+  }
+
+  .info-sub {
+    display: block;
+    font-size: 14px;
+    color: var(--ink-muted);
+    margin-top: 2px;
+  }
+
+  .zone-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .zone-chip {
+    background: var(--surface-soft);
+    border-radius: 12px;
+    padding: 14px 10px;
+    text-align: center;
+  }
+
+  .zone-chip strong {
+    display: block;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 2px;
+  }
+
+  .zone-chip span {
+    display: block;
+    font-size: 12px;
+    color: var(--ink-muted);
+    line-height: 1.35;
+    word-break: keep-all;
+  }
+
+  /* Q&A */
+  .qa-section {
+    margin-top: 18px;
+  }
+
+  .qa-header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 8px;
+  }
+
+  .qa-header-row .section-title {
+    margin: 0;
+  }
+
+  .qa-toggle-all {
+    appearance: none;
+    background: var(--surface-soft);
+    color: var(--ink-muted);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 6px 12px;
+    min-height: 36px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .qa-toggle-all:active {
+    transform: scale(0.97);
+  }
+
+  .qa-list {
+    margin-top: 8px;
+  }
+
+  .qa-item {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .qa-item:last-child {
+    border-bottom: none;
+  }
+
+  .qa-q {
+    width: 100%;
+    appearance: none;
+    background: transparent;
+    border: 0;
+    padding: 16px 0;
+    min-height: 48px;
+    text-align: left;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    cursor: pointer;
+    font-family: inherit;
+    color: var(--ink);
+  }
+
+  .qa-q:active {
+    opacity: 0.72;
+  }
+
+  .qa-q-text {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.48;
+    word-break: keep-all;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .qa-mark {
+    font-family: Hahmlet, Pretendard, serif;
+    color: var(--apricot);
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .qa-chevron {
+    flex-shrink: 0;
+    margin-top: 4px;
+    color: var(--ink-subtle);
+    transition: transform 0.2s ease;
+  }
+
+  .qa-item[data-open="true"] .qa-chevron {
+    transform: rotate(180deg);
+  }
+
+  .qa-a {
+    display: none;
+    padding: 0 0 18px 24px;
+    font-size: 15.5px;
+    line-height: 1.7;
+    color: var(--ink-muted);
+    word-break: keep-all;
+  }
+
+  .qa-item[data-open="true"] .qa-a {
+    display: block;
+  }
+
+  .qa-a p {
+    margin: 0;
+  }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    margin-top: 28px;
+    padding: 0 12px;
+    font-size: 13.5px;
+    color: var(--ink-subtle);
+    line-height: 1.6;
+  }
+
+  .footer-note {
+    display: inline-block;
+    margin-top: 4px;
+    font-family: Hahmlet, Pretendard, serif;
+    color: var(--sage);
+    font-size: 14px;
+  }
+
+  /* Wide screen adaptation */
+  @media (min-width: 780px) {
+    .wrap {
+      padding: 36px 28px 0;
+    }
+
+    .hero {
+      padding: 40px 42px 36px;
+    }
+
+    .main-grid {
+      gap: 22px;
+      margin-top: 22px;
+    }
+
+    .section-card {
+      padding: 28px 28px;
+    }
+
+    .qa-section {
+      margin-top: 22px;
+    }
+  }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="hero-art">
+        <span class="hero-date-pill">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="3"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+          </svg>
+          2027년 1월 9일(토) 오후 4시
+        </span>
+        <svg class="hero-motif" width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M9 13h4l3 11h12l3-8H14"></path>
+          <path d="M19 16v-5a6 6 0 0 1 11.5 2.4"></path>
+          <circle cx="17.5" cy="29.5" r="2.6"></circle>
+          <circle cx="27.5" cy="29.5" r="2.6"></circle>
+          <path d="M7 9l2-2M33 9l-1.5-2" opacity="0.6"></path>
+        </svg>
+      </div>
+
+      <h1>유모차 예배</h1>
+      <p class="hero-lead">
+        아이를 키우느라 온전히 예배하기 아쉬웠던 영유아 가정 부모님들을 위해,
+        아기와 함께 눈치 보지 않고 자유롭게 찬양과 말씀을 누릴 수 있는 ‘유모차 예배’를 준비했습니다.
+        유모차·아기띠와 함께 편한 마음으로 오세요.
+      </p>
+
+      <div class="verse-strip">
+        <span class="verse-ref">마태복음 11:28-30</span>
+        <span class="verse-title">「우리도 자녀입니다.」</span>
+        <span class="verse-preacher">하정훈 목사님</span>
+      </div>
+    </header>
+
+    <div class="main-grid">
+      <section class="section-card" aria-labelledby="info-heading">
+        <h2 class="section-title" id="info-heading">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <polyline points="12 7 12 12 15.5 14"></polyline>
+          </svg>
+          예배 안내
+        </h2>
+
+        <ul class="info-list">
+          <li class="info-row">
+            <span class="info-label">일시</span>
+            <span class="info-value">
+              2027년 1월 9일(토) 오후 4시
+              <span class="info-sub">약 1시간 소요 (사전 신청 없음)</span>
+            </span>
+          </li>
+          <li class="info-row">
+            <span class="info-label">장소</span>
+            <span class="info-value">1층 조이카페</span>
+          </li>
+          <li class="info-row">
+            <span class="info-label">대상</span>
+            <span class="info-value">영유아 자녀를 둔 부모 및 모든 성도</span>
+          </li>
+          <li class="info-row">
+            <span class="info-label">설교</span>
+            <span class="info-value">
+              하정훈 목사님
+              <span class="info-sub">마태복음 11:28-30 「우리도 자녀입니다.」</span>
+            </span>
+          </li>
+          <li class="info-row">
+            <span class="info-label">예배 구성</span>
+            <span class="info-value">찬양 및 설교 총 1시간 이내 소요</span>
+          </li>
+          <li class="info-row">
+            <span class="info-label">문의</span>
+            <span class="info-value">하정훈 목사님 (010-3740-3634)</span>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="section-card qa-section" aria-labelledby="qa-heading">
+      <div class="qa-header-row">
+        <h2 class="section-title" id="qa-heading">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M9.5 9a2.5 2.5 0 0 1 4.9.7c0 1.7-2.4 2.2-2.4 3.8"></path>
+            <line x1="12" y1="17" x2="12.01" y2="17"></line>
+          </svg>
+          자주 묻는 질문 (Q&amp;A)
+        </h2>
+        <button type="button" class="qa-toggle-all" id="toggleAllBtn">모두 접기</button>
+      </div>
+
+      <div class="qa-list" id="qaList">
+        <article class="qa-item" data-open="true">
+          <button type="button" class="qa-q" aria-expanded="true">
+            <span class="qa-q-text"><span class="qa-mark">Q.</span><span>사전 신청을 해야 하나요?</span></span>
+            <svg class="qa-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="qa-a">
+            <p>사전 신청 없이 당일 편하게 오시면 됩니다.</p>
+          </div>
+        </article>
+
+        <article class="qa-item" data-open="true">
+          <button type="button" class="qa-q" aria-expanded="true">
+            <span class="qa-q-text"><span class="qa-mark">Q.</span><span>몇 시쯤 끝나나요?</span></span>
+            <svg class="qa-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="qa-a">
+            <p>아기들과 함께 드리는 예배인 만큼 약 1시간 내외(오후 5시 전후)로 마칩니다.</p>
+          </div>
+        </article>
+
+        <article class="qa-item" data-open="true">
+          <button type="button" class="qa-q" aria-expanded="true">
+            <span class="qa-q-text"><span class="qa-mark">Q.</span><span>아이를 꼭 데려와야 하나요? 첫째(형제·자매)도 같이 가도 될까요?</span></span>
+            <svg class="qa-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="qa-a">
+            <p>영유아 부모를 위한 예배지만 모든 성도에게 열려 있어, 아이 없이 오시거나 첫째·형제자매와 함께 오셔도 됩니다. (부부 중 한 분만 참석하셔도 괜찮습니다.)</p>
+          </div>
+        </article>
+
+        <article class="qa-item" data-open="true">
+          <button type="button" class="qa-q" aria-expanded="true">
+            <span class="qa-q-text"><span class="qa-mark">Q.</span><span>예배 중 아기가 울거나 소리를 내도 괜찮나요?</span></span>
+            <svg class="qa-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="qa-a">
+            <p>기본적으로 영유아 부모를 위한 예배이므로 아이들이 내는 소음은 전혀 상관없습니다. 다만 아이가 많이 울어서 잠시 달래야 할 때는 조이카페 내 2층 공간을 편하게 이용하시면 됩니다.</p>
+          </div>
+        </article>
+
+        <article class="qa-item" data-open="true">
+          <button type="button" class="qa-q" aria-expanded="true">
+            <span class="qa-q-text"><span class="qa-mark">Q.</span><span>일반 예배랑 분위기가 어떻게 다른가요?</span></span>
+            <svg class="qa-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="qa-a">
+            <p>일반 예배와 같이 어른을 위한 찬양과 설교로 이루어진 예배이나, 함께 부르는 찬양 비중을 넉넉히 두어 아기와 함께 부담 없이 찬양과 말씀을 누릴 수 있도록 하려 합니다.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>유모차·아기띠와 함께 편한 마음으로 오세요</div>
+      <div class="footer-note">2027년 1월 9일(토) 오후 4시 · 1층 조이카페</div>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var items = Array.prototype.slice.call(document.querySelectorAll('.qa-item'));
+      var toggleAllBtn = document.getElementById('toggleAllBtn');
+
+      function updateToggleAllLabel() {
+        var anyOpen = items.some(function (el) { return el.getAttribute('data-open') === 'true'; });
+        toggleAllBtn.textContent = anyOpen ? '모두 접기' : '모두 펼치기';
+      }
+
+      items.forEach(function (item) {
+        var btn = item.querySelector('.qa-q');
+        btn.addEventListener('click', function () {
+          var isOpen = item.getAttribute('data-open') === 'true';
+          var next = !isOpen;
+          item.setAttribute('data-open', String(next));
+          btn.setAttribute('aria-expanded', String(next));
+          updateToggleAllLabel();
+        });
+      });
+
+      toggleAllBtn.addEventListener('click', function () {
+        var anyOpen = items.some(function (el) { return el.getAttribute('data-open') === 'true'; });
+        var next = !anyOpen;
+        items.forEach(function (item) {
+          item.setAttribute('data-open', String(next));
+          item.querySelector('.qa-q').setAttribute('aria-expanded', String(next));
+        });
+        updateToggleAllLabel();
+      });
+    })();
+  </script>
+</body>
+</html>
