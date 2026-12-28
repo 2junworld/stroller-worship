@@ -254,6 +254,80 @@
     margin-top: 2px;
   }
 
+  /* Praise setlist */
+  .praise-intro {
+    margin: -4px 0 18px;
+    font-size: 15.5px;
+    line-height: 1.72;
+    color: var(--ink-muted);
+    word-break: keep-all;
+  }
+
+  .song-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .song-item {
+    display: grid;
+    grid-template-columns: 36px 1fr;
+    gap: 12px;
+    padding: 13px 0;
+    border-bottom: 1px solid var(--line);
+    align-items: baseline;
+  }
+
+  .song-item:first-child {
+    border-top: 1px solid var(--line);
+  }
+
+  .song-item:last-child {
+    border-bottom: none;
+    padding-bottom: 2px;
+  }
+
+  .song-num {
+    font-family: Hahmlet, Pretendard, serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--apricot);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .song-body {
+    min-width: 0;
+  }
+
+  .song-tag {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--sage);
+    background: var(--sage-soft);
+    padding: 2px 8px;
+    border-radius: 999px;
+    margin-right: 6px;
+    vertical-align: 1px;
+  }
+
+  .song-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.5;
+    word-break: keep-all;
+  }
+
+  .song-title-sub {
+    display: block;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.5;
+    word-break: keep-all;
+  }
+
   .zone-summary {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -518,6 +592,47 @@
             <span class="info-value">하정훈 목사님 (010-3740-3634)</span>
           </li>
         </ul>
+      </section>
+
+      <section class="section-card" aria-labelledby="praise-heading">
+        <h2 class="section-title" id="praise-heading">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 18V5l12-2v13"></path>
+            <circle cx="6" cy="18" r="3"></circle>
+            <circle cx="18" cy="16" r="3"></circle>
+          </svg>
+          찬양 콘티
+        </h2>
+        <p class="praise-intro">예배 때 함께 부를 찬양을 미리 나눕니다.</p>
+
+        <ol class="song-list">
+          <li class="song-item">
+            <span class="song-num">01</span>
+            <span class="song-body">
+              <span class="song-tag">입례찬양</span>
+              <span class="song-title">단 한분이시라</span>
+            </span>
+          </li>
+          <li class="song-item">
+            <span class="song-num">02</span>
+            <span class="song-body">
+              <span class="song-title">주를 바라보며</span>
+            </span>
+          </li>
+          <li class="song-item">
+            <span class="song-num">03</span>
+            <span class="song-body">
+              <span class="song-title">주님의 임재 앞에서</span>
+              <span class="song-title-sub">멈출 수 없네</span>
+            </span>
+          </li>
+          <li class="song-item">
+            <span class="song-num">04</span>
+            <span class="song-body">
+              <span class="song-title">아버지의 사랑</span>
+            </span>
+          </li>
+        </ol>
       </section>
     </div>
 
